@@ -352,10 +352,10 @@
         }
 
         .full-sign-svg ellipse[cx="100"][cy="260"] {
-            animation: bulbFlicker 1.2s 1;
+            animation: bulbFlicker 3s 1;
         }
         .full-sign-svg ellipse[cx="700"][cy="140"] {
-            animation: bulbFlicker 1.5s 1;
+            animation: bulbFlicker 3.5s 1;
         }
 
         @keyframes bulbFlicker {
@@ -891,7 +891,7 @@
             background-color: rgba(5, 3, 2, 0.98);
             pointer-events: none;
             mix-blend-mode: multiply;
-            animation: clearDarkness 0.5s 1.2s forwards ease-in-out; 
+            animation: clearDarkness 1.5s 3.2s forwards ease-in-out; 
         }
 
         .lighting-overlay::before,
@@ -908,13 +908,13 @@
         .lighting-overlay::before {
             left: calc(50% - clamp(150px, 35vw, 290px));
             top: 48%;
-            animation: bulbFlicker 1.2s 1;
+            animation: bulbFlicker 3s 1;
         }
 
         .lighting-overlay::after {
             left: calc(50% + clamp(150px, 35vw, 290px));
             top: 35%;
-            animation: bulbFlicker 1.5s 1;
+            animation: bulbFlicker 3.5s 1;
         }
 
         @keyframes clearDarkness {
